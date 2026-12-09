@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funngro — Get Paid for Your Vibe. Work with Real Brands.</title>
+  <meta name="description" content="Turn your Reels, Figma, and writing skills into real UPI cash—no boring resumes needed. Built for Indian Gen-Z freelancers (14–19) and brands that move fast.">
+  <meta name="keywords" content="Funngro, Teenlancer, teen freelancing India, earn money as a teenager, hire teen talent, Shark Tank India Funngro, student freelance projects">
+  <meta property="og:title" content="Funngro — Get Paid for Your Vibe. Work with Real Brands.">
+  <meta property="og:description" content="Earn real income as a Teenlancer or hire vetted Gen-Z talent for social media, design, video, and research projects.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.funngro.com/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Funngro",
+    "url": "https://www.funngro.com/",
+    "description": "Teen freelancing and financial literacy platform connecting Teenlancers aged 14-19 with companies for real-world projects."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who can join Funngro as a Teenlancer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any teenager aged 14 to 19 in India with parental consent and a passion for learning digital skills like social media, design, writing, or coding can join Funngro."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do Teenlancers receive payments safely?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Companies deposit project fees in escrow before work begins. Once the project is approved, earnings are transferred directly to the Teenlancer's verified Funngro wallet or linked bank account."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body skeuo-desk-mat min-h-screen flex flex-col">
+
+  <!-- Tactile Top Navigation Bar -->
+  <header class="skeuo-header sticky top-0 z-40 border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm group">
+        <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center skeuo-badge-embossed">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">savings</span>
+        </div>
+        <span class="font-display text-headline-md text-light-on-surface tracking-tight">Funngro</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press">Projects</a>
+        <a href="#how-it-works" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press">How It Works</a>
+        <a href="#estimator" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press">Earnings</a>
+        <a href="#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press">FAQ</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-gutter-md">
+        <button type="button" onclick="switchAudience('company'); document.getElementById('top').scrollIntoView({behavior:'smooth'});" class="skeuo-btn-secondary inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-secondary font-label transition-transform duration-press ease-press cursor-pointer">
+          <span class="text-label-lg">Hire Teens</span>
+        </button>
+        <a href="apply.html" class="skeuo-btn-primary inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-primary font-label transition-transform duration-press ease-press cursor-pointer">
+          <span class="text-label-lg">Start Earning</span>
+        </a>
+      </div>
+
+      <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileMenu()" class="md:hidden skeuo-btn-tactile p-2.5 rounded-md border border-light-outline-variant text-light-on-surface cursor-pointer">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="#categories" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-2">Projects</a>
+      <a href="#how-it-works" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-2">How It Works</a>
+      <a href="#estimator" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-2">Earnings</a>
+      <a href="#faq" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-2">FAQ</a>
+      <div class="grid grid-cols-2 gap-gutter-sm pt-2 border-t border-light-outline-variant">
+        <button type="button" onclick="switchAudience('company'); toggleMobileMenu();" class="skeuo-btn-secondary py-2.5 rounded-md text-light-on-secondary font-label text-label-lg cursor-pointer">Hire Teens</button>
+        <a href="apply.html" class="skeuo-btn-primary py-2.5 rounded-md text-light-on-primary font-label text-label-lg text-center">Start Earning</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- Hero Section: Editorial Desk-Mat with Physical Audience Switch -->
+    <section class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-10 sm:py-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+        <!-- Left Column: Copy, Physical Switch, Dual Push-Buttons -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <span role="status" class="skeuo-sticker-lime inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-on-surface">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">bolt</span>
+              <span class="font-label text-label-sm">Shark Tank India Fav · Gen-Z Gigs</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-label-sm font-label text-light-on-surface-variant">
+              <span role="status" aria-label="Live projects available" class="w-2.5 h-2.5 rounded-full bg-light-secondary ring-2 ring-light-surface-variant inline-block"></span>
+              <span>1,240+ live gigs dropping today</span>
+            </span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface text-balance">Get Paid for Your Vibe. Work with Real Brands.</h1>
+
+          <p id="hero-subtitle" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Turn your Reels, Figma, and writing skills into real UPI cash—no boring resumes needed. Built for Indian Gen-Z freelancers (14–19) and brands that move fast.</p>
+
+          <!-- Physical Tactile Audience Switch -->
+          <div class="flex flex-col gap-gutter-md">
+            <div role="tablist" aria-label="Choose your Funngro experience" class="skeuo-well inline-flex self-start items-center p-1.5 rounded-full border border-light-outline-variant gap-1 max-w-full overflow-x-auto">
+              <button role="tab" id="tab-teenlancer" aria-selected="true" aria-controls="panel-teenlancer" tabindex="0" onclick="switchAudience('teen')" class="skeuo-tab-active px-gutter-md sm:px-gutter-lg py-2.5 rounded-full text-light-primary font-label transition-transform duration-switch-snap ease-switch-snap cursor-pointer inline-flex items-center gap-gutter-sm shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">savings</span>
+                <span class="text-label-lg">I'm a Teenlancer</span>
+              </button>
+              <button role="tab" id="tab-company" aria-selected="false" aria-controls="panel-company" tabindex="-1" onclick="switchAudience('company')" class="px-gutter-md sm:px-gutter-lg py-2.5 rounded-full text-light-on-surface-variant font-label hover:text-light-on-surface transition-transform duration-switch-snap ease-switch-snap cursor-pointer inline-flex items-center gap-gutter-sm shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">business_center</span>
+                <span class="text-label-lg">I'm a Company</span>
+              </button>
+            </div>
+
+            <div role="tabpanel" id="panel-teenlancer" aria-labelledby="tab-teenlancer" tabindex="0" class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-1">
+                <span class="font-title text-title-lg text-light-on-surface">Earn ₹2,000 – ₹15,000 per project</span>
+                <p class="font-body text-body-md text-light-on-surface-variant">Build your real-world portfolio, get verified certificates, and receive direct bank payouts.</p>
+              </div>
+              <a href="apply.html" class="skeuo-btn-primary shrink-0 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md text-light-on-primary font-label transition-transform duration-press ease-press cursor-pointer">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">rocket_launch</span>
+                <span class="text-label-lg">Start Earning Now</span>
+              </a>
+            </div>
+
+            <div role="tabpanel" id="panel-company" aria-labelledby="tab-company" tabindex="0" hidden class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-1">
+                <span class="font-title text-title-lg text-light-on-surface">Hire vetted Gen-Z talent in 24 hours</span>
+                <p class="font-body text-body-md text-light-on-surface-variant">Delegate social media, reels, design, and testing at 60% lower cost with escrow protection.</p>
+              </div>
+              <button type="button" onclick="openCompanyModal()" class="skeuo-btn-secondary shrink-0 inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded-md text-light-on-secondary font-label transition-transform duration-press ease-press cursor-pointer">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_task</span>
+                <span class="text-label-lg">Post a Company Project</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Recessed Metrics Plaque -->
+          <div class="skeuo-well rounded-lg border border-light-outline-variant p-gutter-md grid grid-cols-3 gap-gutter-sm sm:gap-gutter-md">
+            <div class="flex flex-col px-gutter-xs sm:px-gutter-sm">
+              <span class="font-mono text-title-lg sm:text-mono-lg text-light-primary tabular-nums">50L+</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Registered Teenlancers</span>
+            </div>
+            <div class="flex flex-col px-gutter-xs sm:px-gutter-sm border-l border-light-outline-variant">
+              <span class="font-mono text-title-lg sm:text-mono-lg text-light-secondary tabular-nums">4,000+</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Partner Companies</span>
+            </div>
+            <div class="flex flex-col px-gutter-xs sm:px-gutter-sm border-l border-light-outline-variant">
+              <span class="font-mono text-title-lg sm:text-mono-lg text-light-on-surface tabular-nums">4.8/5</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Parent &amp; Founder Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Floating Tactile Desk Showcase -->
+        <div class="lg:col-span-5">
+          <div class="skeuo-card skeuo-stitched rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md animate-tactile-float">
+            <div class="relative rounded-md overflow-hidden border border-light-outline-variant">
+              <img src="assets/v2-landing-1.jpg" alt="Funngro tactile creative desk showing smartphone earnings chart, brass badge, and notebook" class="w-full h-64 sm:h-80 object-cover">
+            </div>
+            <div class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">account_balance_wallet</span>
+                <span class="font-label text-label-lg text-light-on-surface">Escrow Protected Payouts</span>
+              </div>
+              <span role="status" class="skeuo-badge-embossed inline-flex items-center justify-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-mono tabular-nums shrink-0">
+                <span class="text-mono-sm">₹10Cr+ Earned</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Animated Partner & Trust Ticker -->
+    <section aria-label="Trusted brands and live project ticker" class="border-y border-light-outline-variant bg-light-surface-container-low py-4 overflow-hidden">
+      <div class="animate-ticker flex items-center gap-gutter-xl">
+        <span class="font-label text-label-lg text-light-on-surface-variant px-gutter-md">Trusted by 4,000+ smart companies:</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">CarDekho</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">Enerzy</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">StockPe</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">Groww Partners</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">Monech</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">AngelOne Creators</span>
+        <span class="font-label text-label-lg text-light-on-surface-variant px-gutter-md">Trusted by 4,000+ smart companies:</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">CarDekho</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">Enerzy</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">StockPe</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">Groww Partners</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">Monech</span>
+        <span class="skeuo-card px-4 py-1.5 rounded-full border border-light-outline-variant font-title text-title-lg text-light-on-surface">AngelOne Creators</span>
+      </div>
+    </section>
+
+    <!-- Project Categories Section: Asymmetric Flagship + Tactile Ledger -->
+    <section id="categories" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-16 reveal-section">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-lg mb-10">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface">High-Demand Teen Freelance Categories</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">Explore real company projects tailored for creative, analytical, and tech-savvy teenagers.</p>
+        </div>
+        <button type="button" id="toggle-categories-btn" onclick="toggleExtraCategories()" class="skeuo-btn-tactile self-start sm:self-auto px-gutter-lg py-2.5 rounded-md border border-light-outline-variant font-label text-label-lg text-light-on-surface cursor-pointer transition-transform duration-press shrink-0">
+          <span>View All 12 Categories</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <!-- Featured Flagship Category (Left 5 cols) -->
+        <a href="apply.html?category=Social%20Media%20%26%20Reels%20Studio&title=Instagram%20Reels%20%26%20Campus%20Launch&payout=5500&company=Enerzy%20Drinks" class="lg:col-span-5 skeuo-card skeuo-stitched rounded-lg border border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full group hover:-translate-y-1 transition-transform">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">campaign</span>
+              </div>
+              <span class="skeuo-badge-embossed px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Most Popular</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary transition-colors">Social Media &amp; Reels Studio</h3>
+              <p class="font-mono text-mono-lg text-light-primary tabular-nums mt-1">₹2,500 – ₹8,500 / project</p>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">Create short-form Instagram reels, manage Gen-Z community buzz, and run campus launch campaigns for fast-growing D2C brands.</p>
+          </div>
+          <div class="skeuo-well rounded-md border border-light-outline-variant p-gutter-md flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant">340+ open briefs this week</span>
+            <span class="material-symbols-outlined text-light-primary group-hover:translate-x-1 transition-transform" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <!-- Right 7 cols: Tactile Category Index Ledger -->
+        <div class="lg:col-span-7 grid grid-cols-1 gap-gutter-md">
+          <a href="apply.html?category=Graphic%20%26%20UI%20Design&title=UI%2FUX%20App%20Wireframes&payout=4500&company=Kinetix%20FinTech" class="skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-tertiary text-light-on-tertiary flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">palette</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">Graphic &amp; UI Design</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Pitch decks, social carousels, and Figma mobile wireframes.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-tertiary tabular-nums shrink-0">₹3,500 – ₹10,000</span>
+          </a>
+
+          <a href="apply.html?category=Video%20Editing%20%26%20Motion&title=Short-Form%20Kinetic%20Reel%20Series&payout=5500&company=StockPe" class="skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">movie_edit</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">Video Editing &amp; Motion</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Crisp vertical shorts, kinetic captions, and YouTube explainers.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0">₹3,000 – ₹8,500</span>
+          </a>
+
+          <a href="apply.html?category=SEO%20Content%20Writing&title=Gen-Z%20Product%20Blog%20Series&payout=3000&company=Groww%20Partners" class="skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">edit_note</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">SEO Content Writing</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Product blogs, newsletter copy, and Gen-Z editorial stories.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">₹1,500 – ₹4,500</span>
+          </a>
+
+          <a href="apply.html?category=App%20Testing%20%26%20Market%20Research&title=Mobile%20App%20Usability%20Audit&payout=3500&company=CarDekho%20Labs" class="skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bug_report</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">App Testing &amp; Market Research</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">QA bug reports, usability audits, and authentic youth surveys.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0">₹2,000 – ₹5,500</span>
+          </a>
+
+          <!-- Extra Ledger Rows (revealed by View All 12 Categories) -->
+          <a href="apply.html?category=Web%20Development&title=Landing%20Page%20Build&payout=8000&company=AngelOne%20Creators" class="extra-category hidden skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">code</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">Web Development</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Responsive landing pages, portfolios, and no-code sites.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">₹5,000 – ₹15,000</span>
+          </a>
+
+          <a href="apply.html?category=Voiceover%20%26%20Audio&title=Product%20Explainer%20Voiceover&payout=3000&company=Kinetix%20Studio" class="extra-category hidden skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-tertiary text-light-on-tertiary flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">mic</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">Voiceover &amp; Audio</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">English &amp; regional voiceovers for reels, apps, and podcasts.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-tertiary tabular-nums shrink-0">₹1,800 – ₹4,500</span>
+          </a>
+
+          <a href="apply.html?category=Campus%20Ambassador&title=College%20Fest%20Brand%20Activation&payout=5000&company=Enerzy%20Drinks" class="extra-category hidden skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">Campus Ambassador</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Lead student sign-up drives and campus brand activations.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0">₹2,500 – ₹7,000</span>
+          </a>
+
+          <a href="apply.html?category=Data%20Entry%20%26%20Ops&title=Catalog%20Tagging%20%26%20Sheet%20Cleanup&payout=2500&company=CarDekho" class="extra-category hidden skeuo-card-interactive rounded-md border border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0 skeuo-badge-embossed">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">table_chart</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface">Data Entry &amp; Ops</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Organize spreadsheets, verify listings, and tag product catalogs.</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">₹1,500 – ₹3,500</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Tactile Earnings & Savings Estimator -->
+    <section id="estimator" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-12 reveal-section">
+      <div class="skeuo-card skeuo-stitched rounded-xl border border-light-outline-variant p-gutter-lg sm:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface">Interactive Monthly Earnings Dial</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">Slide the mechanical brass dial to estimate how much a Teenlancer earns—or how much a company saves—by completing projects on Funngro each month.</p>
+
+          <div class="skeuo-well rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <label for="project-slider" class="font-label text-label-lg text-light-on-surface">Completed Projects per Month</label>
+              <span id="slider-count" class="font-mono text-mono-lg text-light-primary tabular-nums shrink-0">4 projects</span>
+            </div>
+            <input id="project-slider" type="range" min="1" max="10" value="4" oninput="updateEstimator(this.value)" class="skeuo-slider w-full cursor-pointer">
+            <div class="flex justify-between text-label-sm font-mono text-light-on-surface-variant">
+              <span>1 project</span>
+              <span>5 projects</span>
+              <span>10 projects</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 skeuo-well rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+            <span class="font-label text-label-lg text-light-on-surface-variant">Est. Teenlancer Earnings</span>
+            <span id="teen-payout" class="font-mono text-mono-lg text-light-primary tabular-nums">₹14,000 / mo</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-on-surface-variant">Company Cost Savings</span>
+            <span id="company-savings" class="font-mono text-mono-lg text-light-secondary tabular-nums">₹22,000 saved</span>
+          </div>
+          <a href="apply.html" class="skeuo-btn-primary w-full py-3 rounded-md text-light-on-primary font-label transition-transform duration-press ease-press cursor-pointer text-center">
+            <span class="text-label-lg">Claim Your First Project</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works: Connected Workbench Rail -->
+    <section id="how-it-works" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-16 reveal-section">
+      <div class="flex flex-col gap-gutter-sm mb-10">
+        <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface">How Funngro Works</h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">Four transparent milestones from registration to verified escrow payout.</p>
+      </div>
+
+      <div class="skeuo-well rounded-xl border border-light-outline-variant p-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+        <article class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="font-mono text-mono-sm text-light-primary uppercase">Step 01</span>
+          <h3 class="font-title text-title-lg text-light-on-surface">Create Your Profile</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Verify your student ID with parent approval and select your top creative or technical skills.</p>
+        </article>
+
+        <article class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="font-mono text-mono-sm text-light-secondary uppercase">Step 02</span>
+          <h3 class="font-title text-title-lg text-light-on-surface">Pitch Live Briefs</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Browse vetted projects from 4,000+ companies and attach a quick sample or portfolio link.</p>
+        </article>
+
+        <article class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="font-mono text-mono-sm text-light-tertiary uppercase">Step 03</span>
+          <h3 class="font-title text-title-lg text-light-on-surface">Deliver &amp; Learn</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Collaborate with startup mentors, submit milestones, and earn verified certificates.</p>
+        </article>
+
+        <article class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="font-mono text-mono-sm text-light-primary uppercase">Step 04</span>
+          <h3 class="font-title text-title-lg text-light-on-surface">Escrow Payout</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Receive instant payouts from escrow straight into your Funngro wallet or bank account.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Community Voices (Teenlancers & Founders) -->
+    <section class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-12 reveal-section">
+      <div class="flex flex-col gap-gutter-sm mb-10">
+        <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface">Real Stories from Teenlancers &amp; Founders</h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant">See how teens and startups grow together on Funngro.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+          <p class="font-body text-body-md text-light-on-surface">"I earned ₹18,500 during my summer break editing reels for two D2C skincare brands. Paying for my own coding courses felt unreal."</p>
+          <footer class="flex items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <img src="assets/v2-landing-2.jpg" alt="Aarav Mehta, 17-year-old Teenlancer video editor" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant">
+            <div>
+              <h3 class="font-label text-label-lg text-light-on-surface">Aarav Mehta, 17</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Video Editor · Pune</p>
+            </div>
+          </footer>
+        </article>
+
+        <article class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+          <p class="font-body text-body-md text-light-on-surface">"Funngro helped me turn my Canva hobby into a real UI design portfolio before even entering college."</p>
+          <footer class="flex items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <img src="assets/v2-landing-3.jpg" alt="Diya Nair, 18-year-old Teenlancer UI designer" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant">
+            <div>
+              <h3 class="font-label text-label-lg text-light-on-surface">Diya Nair, 18</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">UI &amp; Graphic Designer · Kochi</p>
+            </div>
+          </footer>
+        </article>
+
+        <article class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+          <p class="font-body text-body-md text-light-on-surface">"Hiring Funngro Teenlancers for our Gen-Z social campaigns cut our turnaround time in half with fresh, authentic ideas."</p>
+          <footer class="flex items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <img src="assets/v2-landing-4.jpg" alt="Rohan Kulkarni, Founder of Kinetix Beverages" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant">
+            <div>
+              <h3 class="font-label text-label-lg text-light-on-surface">Rohan Kulkarni</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Founder, Kinetix Beverages</p>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEO FAQ Accordion -->
+    <section id="faq" class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-16 reveal-section">
+      <div class="text-center mb-10 flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface">Frequently Asked Questions</h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant">Everything teens, parents, and hiring companies ask about Funngro.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <details class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg group" open>
+          <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-lg text-light-on-surface gap-4">
+            <span>Is Funngro safe for teenagers aged 14 to 19?</span>
+            <span class="material-symbols-outlined text-light-primary transition-transform duration-press group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-md">Yes. Every company on Funngro undergoes business verification, all project briefs are moderated, parental consent is built into teen onboarding, and project payments are secured in escrow before work starts.</p>
+        </details>
+
+        <details class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg group">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-lg text-light-on-surface gap-4">
+            <span>How much can a Teenlancer earn on Funngro?</span>
+            <span class="material-symbols-outlined text-light-primary transition-transform duration-press group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-md">Most projects pay between ₹1,500 and ₹10,000 depending on the skill category and scope. Active Teenlancers regularly earn ₹8,000 to ₹25,000+ per month alongside school or college.</p>
+        </details>
+
+        <details class="skeuo-card rounded-md border border-light-outline-variant p-gutter-lg group">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-lg text-light-on-surface gap-4">
+            <span>Why do companies hire Teenlancers through Funngro?</span>
+            <span class="material-symbols-outlined text-light-primary transition-transform duration-press group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-md">Companies get fast, budget-friendly execution on social media, short-form video, research, and testing from digital-native Gen-Z talent who understand youth culture firsthand.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Tactile Footer -->
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-low py-12">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+      <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center skeuo-badge-embossed">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">savings</span>
+          </div>
+          <span class="font-display text-headline-sm text-light-on-surface">Funngro</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant max-w-prose">Empowering smart teens to work with smart companies, build real-world skills, and achieve financial independence.</p>
+      </div>
+
+      <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-light-on-surface">For Teens</h3>
+        <a href="#categories" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Browse Projects</a>
+        <a href="#estimator" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Earnings Dial</a>
+        <a href="#how-it-works" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">How It Works</a>
+      </div>
+
+      <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-light-on-surface">For Companies</h3>
+        <button type="button" onclick="openCompanyModal()" class="text-left font-body text-body-sm text-light-on-surface-variant hover:text-light-primary cursor-pointer">Post a Project</button>
+        <a href="#categories" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Skill Categories</a>
+        <a href="#faq" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Safety &amp; Escrow</a>
+      </div>
+
+      <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-light-on-surface">Get the App</h3>
+        <button type="button" onclick="openAppModal()" class="skeuo-btn-tactile px-4 py-2.5 rounded-md border border-light-outline-variant font-label text-label-sm text-light-on-surface inline-flex items-center justify-center gap-2 cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">download</span>
+          <span>Download Funngro App</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Company Project Modal -->
+  <div id="company-modal" hidden onclick="if (event.target === this) closeCompanyModal()" class="fixed inset-0 z-50 bg-black/45 backdrop-blur-xs flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="company-modal-title">
+    <div class="skeuo-card rounded-xl border border-light-outline-variant max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 id="company-modal-title" class="font-headline text-headline-md text-light-on-surface">Post a Company Project</h3>
+        <button type="button" onclick="closeCompanyModal()" aria-label="Close modal" class="skeuo-btn-tactile p-1.5 rounded-md border border-light-outline-variant cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form id="company-brief-form" onsubmit="submitCompanyBrief(event)" class="flex flex-col gap-gutter-md">
+        <div>
+          <label for="comp-name" class="font-label text-label-lg text-light-on-surface block mb-1">Company Name</label>
+          <input id="comp-name" type="text" required placeholder="e.g., Kinetix Beverages" class="skeuo-paper-well w-full px-gutter-md py-2.5 rounded-DEFAULT border border-light-outline-variant font-body text-body-md">
+        </div>
+        <div>
+          <label for="comp-email" class="font-label text-label-lg text-light-on-surface block mb-1">Work Email</label>
+          <input id="comp-email" type="email" required placeholder="founder@company.com" class="skeuo-paper-well w-full px-gutter-md py-2.5 rounded-DEFAULT border border-light-outline-variant font-body text-body-md">
+        </div>
+        <div>
+          <label for="comp-budget" class="font-label text-label-lg text-light-on-surface block mb-1">Estimated Budget (₹)</label>
+          <input id="comp-budget" type="number" min="1500" step="500" value="5000" required class="skeuo-paper-well w-full px-gutter-md py-2.5 rounded-DEFAULT border border-light-outline-variant font-mono text-body-md">
+        </div>
+        <button type="submit" class="skeuo-btn-secondary w-full py-3 rounded-md text-light-on-secondary font-label text-label-lg cursor-pointer">Submit Company Brief</button>
+      </form>
+      <div id="company-brief-success" hidden class="skeuo-well rounded-md border border-light-secondary p-gutter-md text-center flex flex-col gap-2">
+        <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">verified</span>
+        <p class="font-title text-title-lg text-light-on-surface">Brief Received!</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Our team will match you with vetted Teenlancers within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Download Modal -->
+  <div id="app-modal" hidden onclick="if (event.target === this) closeAppModal()" class="fixed inset-0 z-50 bg-black/45 backdrop-blur-xs flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="app-modal-title">
+    <div class="skeuo-card rounded-xl border border-light-outline-variant max-w-md w-full p-gutter-xl flex flex-col gap-gutter-md text-center">
+      <div class="flex items-center justify-between">
+        <h3 id="app-modal-title" class="font-headline text-headline-md text-light-on-surface">Get the Funngro App</h3>
+        <button type="button" onclick="closeAppModal()" aria-label="Close modal" class="skeuo-btn-tactile p-1.5 rounded-md border border-light-outline-variant cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant">Available on Android &amp; iOS. Track projects, chat with mentors, and withdraw escrow payouts straight to your bank.</p>
+      <div class="grid grid-cols-2 gap-gutter-md pt-2">
+        <a href="https://play.google.com/store" target="_blank" rel="noopener noreferrer" class="skeuo-btn-primary py-3 px-4 rounded-md text-light-on-primary font-label text-label-lg">Google Play</a>
+        <a href="https://www.apple.com/app-store/" target="_blank" rel="noopener noreferrer" class="skeuo-btn-secondary py-3 px-4 rounded-md text-light-on-secondary font-label text-label-lg">App Store</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const isHidden = menu.hidden;
+      menu.hidden = !isHidden;
+      btn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    function switchAudience(mode) {
+      const teenTab = document.getElementById('tab-teenlancer');
+      const compTab = document.getElementById('tab-company');
+      const teenPanel = document.getElementById('panel-teenlancer');
+      const compPanel = document.getElementById('panel-company');
+
+      if (mode === 'teen') {
+        teenTab.setAttribute('aria-selected', 'true');
+        teenTab.setAttribute('tabindex', '0');
+        teenTab.classList.add('skeuo-tab-active', 'text-light-primary');
+        teenTab.classList.remove('text-light-on-surface-variant');
+
+        compTab.setAttribute('aria-selected', 'false');
+        compTab.setAttribute('tabindex', '-1');
+        compTab.classList.remove('skeuo-tab-active', 'text-light-secondary');
+        compTab.classList.add('text-light-on-surface-variant');
+
+        teenPanel.hidden = false;
+        compPanel.hidden = true;
+      } else {
+        compTab.setAttribute('aria-selected', 'true');
+        compTab.setAttribute('tabindex', '0');
+        compTab.classList.add('skeuo-tab-active', 'text-light-secondary');
+        compTab.classList.remove('text-light-on-surface-variant');
+
+        teenTab.setAttribute('aria-selected', 'false');
+        teenTab.setAttribute('tabindex', '-1');
+        teenTab.classList.remove('skeuo-tab-active', 'text-light-primary');
+        teenTab.classList.add('text-light-on-surface-variant');
+
+        compPanel.hidden = false;
+        teenPanel.hidden = true;
+      }
+    }
+
+    function updateEstimator(val) {
+      const count = parseInt(val, 10);
+      document.getElementById('slider-count').textContent = count + (count === 1 ? ' project' : ' projects');
+      document.getElementById('teen-payout').textContent = '₹' + (count * 3500).toLocaleString('en-IN') + ' / mo';
+      document.getElementById('company-savings').textContent = '₹' + (count * 5500).toLocaleString('en-IN') + ' saved';
+    }
+
+    let extraExpanded = false;
+    function toggleExtraCategories() {
+      extraExpanded = !extraExpanded;
+      document.querySelectorAll('.extra-category').forEach(el => {
+        el.classList.toggle('hidden', !extraExpanded);
+      });
+      document.querySelector('#toggle-categories-btn span').textContent = extraExpanded ? 'Show Top 5 Categories' : 'View All 12 Categories';
+    }
+
+    function openCompanyModal() {
+      document.getElementById('company-brief-form').hidden = false;
+      document.getElementById('company-brief-success').hidden = true;
+      document.getElementById('company-modal').hidden = false;
+    }
+    function closeCompanyModal() {
+      document.getElementById('company-modal').hidden = true;
+    }
+    function submitCompanyBrief(e) {
+      e.preventDefault();
+      document.getElementById('company-brief-form').hidden = true;
+      document.getElementById('company-brief-success').hidden = false;
+    }
+
+    function openAppModal() {
+      document.getElementById('app-modal').hidden = false;
+    }
+    function closeAppModal() {
+      document.getElementById('app-modal').hidden = true;
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeCompanyModal();
+        closeAppModal();
+      }
+    });
+  </script>
+</body>
+</html>

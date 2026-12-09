@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply for UI/UX App Wireframes — Funngro Project Application</title>
+  <meta name="description" content="Submit your Teenlancer project application for UI/UX App Wireframes on Funngro. Share your portfolio, availability, and pitch with verified companies.">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body skeuo-desk-mat min-h-screen flex flex-col">
+
+  <!-- Task Flow Contextual Header (Back Button + Title + Escrow Seal) -->
+  <header class="skeuo-header sticky top-0 z-40 border-b border-light-outline-variant">
+    <div class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg h-20 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm sm:gap-gutter-md">
+        <a href="index.html" class="skeuo-btn-tactile inline-flex items-center gap-gutter-xs sm:gap-gutter-sm px-gutter-sm sm:px-gutter-md py-2 rounded-md border border-light-outline-variant text-light-on-surface font-label transition-transform duration-press cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          <span class="text-label-lg hidden sm:inline">Back to Projects</span>
+          <span class="text-label-lg sm:hidden">Back</span>
+        </a>
+        <span class="font-display text-headline-sm text-light-on-surface">Project Application</span>
+      </div>
+
+      <span role="status" class="skeuo-badge-embossed inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant shrink-0">
+        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified_user</span>
+        <span id="header-escrow-badge" class="font-label text-label-sm">Escrow Protected · ₹4,500</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- Focused Single-Column Tactile Paper Form -->
+  <main class="flex-1 max-w-3xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-10 sm:py-12">
+
+    <!-- Acid-Lime Clipboard Clasp -->
+    <div class="flex justify-center -mb-4 relative z-10">
+      <div class="skeuo-brass-clip px-6 sm:px-8 py-2 rounded-t-lg rounded-b-sm border border-light-outline flex items-center gap-gutter-sm text-light-on-surface">
+        <span class="w-2.5 h-2.5 rounded-full bg-light-surface border border-light-outline inline-block"></span>
+        <span class="font-mono text-label-sm uppercase tracking-wider">Funngro Brief #FG-2048</span>
+        <span class="w-2.5 h-2.5 rounded-full bg-light-surface border border-light-outline inline-block"></span>
+      </div>
+    </div>
+
+    <!-- Tactile Paper Sheet -->
+    <section class="skeuo-paper-sheet rounded-lg border border-light-outline-variant p-gutter-lg sm:p-gutter-xl pt-10 flex flex-col gap-gutter-lg relative">
+
+      <!-- Brief Summary Header on Paper -->
+      <header class="border-b-2 border-dashed border-light-outline-variant pb-gutter-lg flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-md sm:gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="brief-category" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Graphic &amp; UI Design · Remote</span>
+          <h1 id="brief-title" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface">UI/UX App Wireframes</h1>
+          <p id="brief-meta" class="font-body text-body-md text-light-on-surface-variant">Posted by Kinetix FinTech · 5-day turnaround · Beginner friendly</p>
+        </div>
+        <div class="skeuo-paper-well rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm sm:text-right shrink-0 self-start">
+          <span class="font-label text-label-sm text-light-on-surface-variant block">Project Payout</span>
+          <span id="brief-payout" class="font-mono text-mono-lg text-light-secondary tabular-nums">₹4,500</span>
+        </div>
+      </header>
+
+      <!-- Application Form -->
+      <form id="application-form" onsubmit="submitApplication(event)" class="flex flex-col gap-gutter-lg">
+
+        <!-- Applicant Identity Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="teen-name" class="font-label text-label-lg text-light-on-surface">Full Name</label>
+            <input id="teen-name" type="text" required value="Diya Nair" placeholder="Enter your full name" class="skeuo-paper-well w-full px-gutter-md py-2.5 rounded-DEFAULT border border-light-outline-variant font-body text-body-md text-light-on-surface">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="teen-age" class="font-label text-label-lg text-light-on-surface">Age (14–19)</label>
+            <input id="teen-age" type="number" min="14" max="19" required value="18" class="skeuo-paper-well w-full px-gutter-md py-2.5 rounded-DEFAULT border border-light-outline-variant font-mono text-body-md text-light-on-surface tabular-nums">
+          </div>
+        </div>
+
+        <!-- Portfolio / Sample Link -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="portfolio-url" class="font-label text-label-lg text-light-on-surface">Portfolio or Sample Work Link</label>
+          <input id="portfolio-url" type="url" required value="https://behance.net/diyanair-ui" placeholder="https://figma.com/... or Google Drive link" class="skeuo-paper-well w-full px-gutter-md py-2.5 rounded-DEFAULT border border-light-outline-variant font-body text-body-md text-light-on-surface">
+        </div>
+
+        <!-- Tactile Availability Chip Selector -->
+        <fieldset class="flex flex-col gap-gutter-sm">
+          <legend class="font-label text-label-lg text-light-on-surface mb-1">Weekly Availability</legend>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="selectAvailability(this)" class="avail-chip skeuo-chip-active px-gutter-md py-2 rounded-full text-light-on-secondary font-label text-label-sm cursor-pointer transition-transform duration-press">10–15 hrs / week</button>
+            <button type="button" onclick="selectAvailability(this)" class="avail-chip skeuo-btn-tactile px-gutter-md py-2 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer transition-transform duration-press">Weekends only</button>
+            <button type="button" onclick="selectAvailability(this)" class="avail-chip skeuo-btn-tactile px-gutter-md py-2 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer transition-transform duration-press">Can start today</button>
+          </div>
+        </fieldset>
+
+        <!-- Tactile Ruled Pitch Textarea -->
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-2">
+            <label for="pitch-text" class="font-label text-label-lg text-light-on-surface">Why are you a great fit for this project?</label>
+            <span id="char-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">141 / 400</span>
+          </div>
+          <textarea id="pitch-text" rows="4" maxlength="400" required oninput="updateCharCount(this.value)" class="skeuo-paper-well w-full px-gutter-md py-3 rounded-DEFAULT border border-light-outline-variant font-body text-body-md text-light-on-surface">I have designed 4 mobile onboarding flows in Figma for college clubs and D2C brands. I can deliver clean, interactive wireframes within 4 days.</textarea>
+        </div>
+
+        <!-- Sample Attachment Well -->
+        <div class="skeuo-paper-well rounded-md border border-dashed border-light-outline p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-10 h-10 rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">attach_file</span>
+            </div>
+            <div>
+              <span id="attachment-name" class="font-label text-label-lg text-light-on-surface block">Wireframe_Sample_2026.pdf</span>
+              <span id="attachment-meta" class="font-body text-body-sm text-light-on-surface-variant">1.8 MB · Attached from Funngro Locker</span>
+            </div>
+          </div>
+          <input type="file" id="attachment-input" class="hidden" onchange="handleFileChange(this)">
+          <button type="button" onclick="document.getElementById('attachment-input').click()" class="skeuo-btn-tactile px-3 py-1.5 rounded-DEFAULT border border-light-outline-variant font-label text-label-sm text-light-on-surface cursor-pointer self-start sm:self-auto">
+            <span>Replace</span>
+          </button>
+        </div>
+
+        <!-- Parental Consent & Terms Check -->
+        <label class="flex items-start sm:items-center gap-gutter-sm cursor-pointer">
+          <input type="checkbox" checked required class="mt-0.5 sm:mt-0 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+          <span class="font-body text-body-sm text-light-on-surface-variant">I confirm parent/guardian approval and agree to Funngro's escrow milestone terms.</span>
+        </label>
+
+        <!-- Submit Action Row -->
+        <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <button type="button" onclick="saveDraft()" class="skeuo-btn-tactile px-gutter-lg py-3 rounded-md border border-light-outline-variant font-label text-label-lg text-light-on-surface cursor-pointer transition-transform duration-press">
+            <span id="save-draft-label">Save Draft</span>
+          </button>
+
+          <button type="submit" class="skeuo-btn-primary inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-md text-light-on-primary font-label transition-transform duration-press ease-press cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+            <span class="text-label-lg">Submit Project Application</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Stamped Confirmation Plaque (Hidden until submit) -->
+      <div id="submit-confirmation" hidden class="animate-stamp skeuo-paper-well rounded-lg border-2 border-light-secondary p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+        <div class="w-14 h-14 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center skeuo-badge-embossed">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">verified</span>
+        </div>
+        <h2 class="font-headline text-headline-md text-light-on-surface">Application Stamped &amp; Sent!</h2>
+        <p id="confirmation-message" class="font-body text-body-md text-light-on-surface-variant max-w-prose">Kinetix FinTech has received your application for UI/UX App Wireframes. You will receive a notification in your Funngro app within 24 hours.</p>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+          <button type="button" onclick="resetApplication()" class="skeuo-btn-tactile px-gutter-lg py-2.5 rounded-md border border-light-outline-variant font-label text-label-lg text-light-on-surface cursor-pointer">
+            <span>Edit Application</span>
+          </button>
+          <a href="index.html" class="skeuo-btn-tactile px-gutter-lg py-2.5 rounded-md border border-light-outline-variant font-label text-label-lg text-light-secondary">
+            <span>Browse More Projects</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const briefCategory = params.get('category');
+    const briefTitle = params.get('title');
+    const briefPayout = params.get('payout');
+    const briefCompany = params.get('company');
+
+    if (briefCategory) {
+      document.getElementById('brief-category').textContent = briefCategory + ' · Remote';
+    }
+    if (briefTitle) {
+      document.getElementById('brief-title').textContent = briefTitle;
+      document.title = 'Apply for ' + briefTitle + ' — Funngro Project Application';
+    }
+    if (briefPayout) {
+      const formatted = '₹' + Number(briefPayout).toLocaleString('en-IN');
+      document.getElementById('brief-payout').textContent = formatted;
+      document.getElementById('header-escrow-badge').textContent = 'Escrow Protected · ' + formatted;
+    }
+    if (briefCompany || briefTitle) {
+      const comp = briefCompany || 'Kinetix FinTech';
+      const ttl = briefTitle || 'UI/UX App Wireframes';
+      document.getElementById('brief-meta').textContent = 'Posted by ' + comp + ' · 5-day turnaround · Beginner friendly';
+      document.getElementById('confirmation-message').textContent =
+        comp + ' has received your application for ' + ttl + '. You will receive a notification in your Funngro app within 24 hours.';
+    }
+
+    function selectAvailability(btn) {
+      document.querySelectorAll('.avail-chip').forEach(el => {
+        el.classList.remove('skeuo-chip-active', 'text-light-on-secondary');
+        el.classList.add('skeuo-btn-tactile', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+      });
+      btn.classList.remove('skeuo-btn-tactile', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+      btn.classList.add('skeuo-chip-active', 'text-light-on-secondary');
+    }
+
+    function updateCharCount(val) {
+      document.getElementById('char-count').textContent = val.length + ' / 400';
+    }
+
+    function handleFileChange(input) {
+      if (input.files && input.files[0]) {
+        const file = input.files[0];
+        const sizeMb = (file.size / (1024 * 1024)).toFixed(2);
+        document.getElementById('attachment-name').textContent = file.name;
+        document.getElementById('attachment-meta').textContent = sizeMb + ' MB · Ready to upload';
+      }
+    }
+
+    function saveDraft() {
+      const draft = {
+        name: document.getElementById('teen-name').value,
+        age: document.getElementById('teen-age').value,
+        portfolio: document.getElementById('portfolio-url').value,
+        pitch: document.getElementById('pitch-text').value,
+      };
+      localStorage.setItem('funngro_application_draft', JSON.stringify(draft));
+      const label = document.getElementById('save-draft-label');
+      label.textContent = 'Draft Saved!';
+      setTimeout(() => { label.textContent = 'Save Draft'; }, 2000);
+    }
+
+    function submitApplication(e) {
+      e.preventDefault();
+      document.getElementById('application-form').hidden = true;
+      document.getElementById('submit-confirmation').hidden = false;
+    }
+
+    function resetApplication() {
+      document.getElementById('submit-confirmation').hidden = true;
+      document.getElementById('application-form').hidden = false;
+    }
+
+    updateCharCount(document.getElementById('pitch-text').value);
+  </script>
+</body>
+</html>

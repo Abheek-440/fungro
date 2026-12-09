@@ -1,0 +1,222 @@
+/* Funngro v2 Funky Gen-Z Skeuomorphic Sticker & Tactile Surfaces */
+[hidden] {
+  display: none !important;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.skeuo-desk-mat {
+  background-image:
+    radial-gradient(rgba(110, 58, 202, 0.08) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(217, 56, 0, 0.05) 1.5px, transparent 1.5px);
+  background-size: 24px 24px, 12px 12px;
+  background-position: 0 0, 12px 12px;
+}
+
+.skeuo-header {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF1ED 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 4px 14px rgba(40, 24, 19, 0.08);
+}
+
+.skeuo-btn-primary {
+  background: linear-gradient(180deg, #C73200 0%, #AD2B00 60%, #882000 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 5px 0 #601400, 0 10px 20px rgba(173, 43, 0, 0.28);
+}
+.skeuo-btn-primary:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+}
+.skeuo-btn-primary:active {
+  transform: translateY(3px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 2px 0 #601400, 0 3px 6px rgba(173, 43, 0, 0.2);
+}
+
+.skeuo-btn-secondary {
+  background: linear-gradient(180deg, #713DCC 0%, #581DB3 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.38), 0 5px 0 #3F008D, 0 10px 20px rgba(110, 58, 202, 0.25);
+}
+.skeuo-btn-secondary:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+}
+.skeuo-btn-secondary:active {
+  transform: translateY(3px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 2px 0 #3F008D, 0 3px 6px rgba(110, 58, 202, 0.18);
+}
+
+.skeuo-btn-tactile {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFE9E4 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 4px 0 #E5BEB4, 0 6px 12px rgba(40, 24, 19, 0.1);
+}
+.skeuo-btn-tactile:hover {
+  transform: translateY(-1px);
+}
+.skeuo-btn-tactile:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 1px 2px rgba(40, 24, 19, 0.12), 0 1px 0 #E5BEB4;
+}
+
+.skeuo-card {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF3EF 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 5px 0 #E5BEB4, 0 14px 28px -8px rgba(40, 24, 19, 0.14);
+}
+
+.skeuo-card-interactive {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF3EF 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 5px 0 #E5BEB4, 0 10px 22px -6px rgba(40, 24, 19, 0.12);
+  transition: transform 200ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+.skeuo-card-interactive:hover {
+  transform: translateY(-4px) rotate(-0.5deg);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 8px 0 #E5BEB4, 0 18px 32px -6px rgba(40, 24, 19, 0.18);
+}
+
+.skeuo-sticker-lime {
+  background: linear-gradient(180deg, #D9FF33 0%, #C4F000 100%);
+  color: #281813;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 3px 0 #7E9C00, 0 6px 12px rgba(40, 24, 19, 0.16);
+  transform: rotate(-1.5deg);
+}
+
+.skeuo-well {
+  background-color: #F4DED8;
+  box-shadow: inset 0 2px 6px rgba(36, 25, 22, 0.16), 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.skeuo-tab-active {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF3EF 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 2px 6px rgba(36, 25, 22, 0.16);
+}
+
+.skeuo-badge-embossed {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 2px 5px rgba(36, 25, 22, 0.15);
+}
+
+.skeuo-stitched {
+  outline: 2px dashed rgba(139, 113, 106, 0.35);
+  outline-offset: -8px;
+}
+
+/* Machined Brass Range Slider */
+input[type="range"].skeuo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 9999px;
+  background: #EBD5D0;
+  box-shadow: inset 0 2px 4px rgba(36, 25, 22, 0.2), 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+input[type="range"].skeuo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #FDE68A 0%, #D97706 65%, #92400E 100%);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 3px 6px rgba(36, 25, 22, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.7);
+  cursor: grab;
+}
+input[type="range"].skeuo-slider::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #FDE68A 0%, #D97706 65%, #92400E 100%);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 3px 6px rgba(36, 25, 22, 0.28);
+  cursor: grab;
+}
+
+/* Tactile Stacked Paper Sheet with Notebook Margin Rule (Application Form) */
+.skeuo-paper-sheet {
+  background-color: #FFFDFB;
+  background-image:
+    linear-gradient(90deg, transparent 44px, rgba(217, 56, 0, 0.16) 44px, rgba(217, 56, 0, 0.16) 46px, transparent 46px),
+    linear-gradient(rgba(229, 190, 180, 0.24) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 36px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 4px 0 #FADCD4,
+    0 5px 0 #E5BEB4,
+    0 9px 0 #FFE9E4,
+    0 10px 0 #E5BEB4,
+    0 20px 40px -8px rgba(40, 24, 19, 0.18);
+}
+
+.skeuo-brass-clip {
+  background: linear-gradient(180deg, #D9FF33 0%, #C4F000 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 4px 0 #7E9C00, 0 6px 12px rgba(40, 24, 19, 0.2);
+}
+
+.skeuo-paper-well {
+  background-color: #FFF1ED;
+  box-shadow: inset 0 2px 5px rgba(40, 24, 19, 0.12), 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+.skeuo-paper-well:focus {
+  outline: none;
+  box-shadow: inset 0 2px 5px rgba(40, 24, 19, 0.12), 0 0 0 2px #AD2B00;
+}
+
+.skeuo-chip-active {
+  background: linear-gradient(180deg, #8B59E7 0%, #6E3ACA 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 3px 0 #3F008D;
+}
+
+/* Motion Design Keyframes */
+@keyframes tactileFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes tickerScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes stampPop {
+  0% { transform: scale(0.92); opacity: 0; }
+  70% { transform: scale(1.03); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-tactile-float {
+  animation: tactileFloat 5s ease-in-out infinite;
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 28s linear infinite;
+}
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+.animate-stamp {
+  animation: stampPop 320ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.reveal-section {
+  transition: transform 420ms cubic-bezier(0.16, 1, 0.3, 1), opacity 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-tactile-float,
+  .animate-ticker,
+  .animate-stamp {
+    animation: none;
+  }
+  .reveal-section {
+    transition: none;
+  }
+}
